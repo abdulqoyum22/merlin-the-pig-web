@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Merlin The Pig - The Ultimate Memecoin</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'primary-orange': '#FF9966',
+              'primary-coral': '#FF7A4D',
+              'bg-light': '#FFFAF7',
+              'bg-cream': '#FFF5F0',
+              'bg-darker': '#FFEBE5',
+              'text-dark': '#1a1a1a',
+              'text-secondary': '#666666',
+            },
+            fontFamily: {
+              'sans': ['Inter', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'sans-serif'],
+            },
+            textShadow: {
+              'sm': '0 1px 2px rgba(0, 0, 0, 0.05)',
+              'base': '0 2px 4px rgba(255, 153, 102, 0.1)',
+              'md': '0 4px 6px rgba(255, 153, 102, 0.12)',
+              'lg': '0 8px 12px rgba(255, 153, 102, 0.15)',
+              'xl': '0 12px 20px rgba(255, 153, 102, 0.18)',
+            },
+            letterSpacing: {
+              'tighter': '-0.05em',
+              'tight': '-0.025em',
+              'normal': '0em',
+              'wide': '0.025em',
+              'wider': '0.05em',
+              'widest': '0.1em',
+            },
+            animation: {
+              'fade-in': 'fadeIn 0.6s ease-out',
+              'slide-up': 'slideUp 0.6s ease-out',
+              'bounce-gentle': 'bounceGentle 3s infinite',
+              'pulse-glow': 'pulseGlow 2s ease-in-out infinite',
+            },
+            keyframes: {
+              fadeIn: {
+                '0%': { opacity: '0' },
+                '100%': { opacity: '1' },
+              },
+              slideUp: {
+                '0%': { opacity: '0', transform: 'translateY(30px)' },
+                '100%': { opacity: '1', transform: 'translateY(0)' },
+              },
+              bounceGentle: {
+                '0%, 100%': { transform: 'translateY(0)' },
+                '50%': { transform: 'translateY(-8px)' },
+              },
+              pulseGlow: {
+                '0%, 100%': { boxShadow: '0 0 0 0 rgba(255, 153, 102, 0.7)' },
+                '50%': { boxShadow: '0 0 0 10px rgba(255, 153, 102, 0)' },
+              },
+            },
+          }
+        }
+      }
+    </script>
+</head>
+<body class="bg-bg-light min-h-screen font-sans text-text-dark">
+  
+  <!-- Navigation Menu -->
+  <nav class="fixed top-0 right-0 z-50 pt-6 pr-6">
+    <button id="menu-toggle" class="p-3 bg-gradient-to-br from-primary-orange to-primary-coral rounded-full shadow-lg hover:shadow-2xl hover:scale-110 transition-all text-white" aria-label="Toggle menu">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+      </svg>
+    </button>
+    <div id="menu" class="hidden absolute top-full right-0 mt-2 bg-bg-cream border-2 border-primary-orange/20 rounded-2xl shadow-2xl p-6 w-52">
+      <a href="#about" class="block px-4 py-3 text-text-dark hover:text-white hover:bg-gradient-to-r hover:from-primary-orange hover:to-primary-coral rounded-lg transition-all font-medium">About</a>
+      <a href="#narrative" class="block px-4 py-3 text-text-dark hover:text-white hover:bg-gradient-to-r hover:from-primary-orange hover:to-primary-coral rounded-lg transition-all font-medium">Narrative</a>
+      <a href="#community" class="block px-4 py-3 text-text-dark hover:text-white hover:bg-gradient-to-r hover:from-primary-orange hover:to-primary-coral rounded-lg transition-all font-medium">Community</a>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="relative w-full min-h-screen flex items-center justify-center pt-20 pb-20 bg-bg-light">
+    <div class="max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-center">
+        <!-- Left: Content -->
+        <div class="animate-fade-in">
+          <h1 class="text-5xl sm:text-6xl lg:text-7xl font-black text-text-dark mb-6 leading-tight [text-shadow:_0_4px_6px_rgba(255,153,102,0.15)] tracking-wider">
+            Merlin The Pig
+          </h1>
+          <p class="text-lg sm:text-xl text-text-secondary mb-8 leading-relaxed max-w-xl font-medium">
+            The memecoin that broke the internet. Playful. Powerful. Community-driven. Join the movement.
+          </p>
+          <div class="flex gap-4 flex-wrap">
+            <a href="https://pump.fun/coin/Fu6Vi2K8P9ih9k8dSCEp6kpMYwvbzbBHBNApN4jipump" class="px-8 py-4 bg-gradient-to-r from-primary-orange to-primary-coral text-white font-bold rounded-full shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300">
+              Buy Now
+            </a>
+            <a href="#about" class="px-8 py-4 border-2 border-primary-orange text-primary-orange font-bold rounded-full hover:bg-bg-cream transition-all duration-300">
+              Learn More
+            </a>
+          </div>
+        </div>
+
+        <!-- Right: Hero Image -->
+        <div class="animate-slide-up">
+          <div class="relative">
+            <img src="./images/merlin-main.jpeg" alt="Merlin The Pig" class="relative w-full h-auto rounded-3xl shadow-2xl object-cover animate-bounce-gentle">
+            <div class="absolute inset-0 bg-gradient-to-br from-primary-orange/20 to-primary-coral/10 rounded-3xl"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Merlin Section -->
+  <section class="w-full bg-bg-light px-4 sm:px-6 lg:px-8 py-24 sm:py-28 lg:py-32">
+    <div class="max-w-7xl mx-auto">
+      <h2 class="text-3xl sm:text-4xl font-bold text-center text-text-dark mb-16 animate-fade-in [text-shadow:_0_2px_4px_rgba(255,153,102,0.1)] tracking-wide">Why Merlin? 🔮</h2>
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <!-- Image -->
+        <div class="order-last lg:order-first opacity-0 animate-fade-in" style="animation-delay: 0.1s;">
+          <div class="relative">
+            <img src="./images/merlin-hot.jpeg" alt="Merlin Hot" class="relative w-full h-auto rounded-3xl shadow-xl object-cover">
+            <div class="absolute inset-0 bg-gradient-to-br from-primary-orange/15 to-primary-coral/10 rounded-3xl"></div>
+          </div>
+        </div>
+
+        <!-- Content -->
+        <div class="opacity-0 animate-fade-in" style="animation-delay: 0.2s;">
+          <h2 class="text-4xl sm:text-5xl font-black text-text-dark mb-6 [text-shadow:_0_4px_8px_rgba(255,153,102,0.12)] tracking-wider">Why Is Merlin Everywhere?</h2>
+          <p class="text-lg text-text-secondary mb-8 leading-relaxed font-medium">
+            Merlin broke the internet. With millions of supporters and a playful community behind every move, this memecoin proves that culture + community = unstoppable growth.
+          </p>
+          <div class="space-y-4">
+            <div class="flex gap-4 items-start">
+              <div class="w-10 h-10 rounded-full bg-primary-orange flex items-center justify-center text-white font-bold flex-shrink-0">✓</div>
+              <div>
+                <h3 class="font-bold text-text-dark mb-1">Viral Community</h3>
+                <p class="text-text-secondary">Thousands of supporters pushing the narrative</p>
+              </div>
+            </div>
+            <div class="flex gap-4 items-start">
+              <div class="w-10 h-10 rounded-full bg-primary-orange flex items-center justify-center text-white font-bold flex-shrink-0">✓</div>
+              <div>
+                <h3 class="font-bold text-text-dark mb-1">Playful Energy</h3>
+                <p class="text-text-secondary">Fun, relatable, and authentically memecoin</p>
+              </div>
+            </div>
+            <div class="flex gap-4 items-start">
+              <div class="w-10 h-10 rounded-full bg-primary-orange flex items-center justify-center text-white font-bold flex-shrink-0">✓</div>
+              <div>
+                <h3 class="font-bold text-text-dark mb-1">Community-Driven</h3>
+                <p class="text-text-secondary">Powered by people, not hype</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Token Stats Section -->
+  <section class="w-full bg-bg-light px-4 sm:px-6 lg:px-8 py-24 sm:py-28 lg:py-32">
+    <div class="max-w-7xl mx-auto">
+        <!-- Left Container - Token Stats -->
+        <div class="space-y-6">
+        <h2 class="text-3xl sm:text-4xl font-bold text-center text-text-dark mb-4 animate-fade-in [text-shadow:_0_2px_4px_rgba(255,153,102,0.1)] tracking-wide">Token Stats</h2>
+        <p class="text-center text-text-secondary mb-12 text-sm sm:text-base">Real-time data from DexScreener</p>
+          
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 lg:gap-6">
+            <!-- Price -->
+          <div class="relative p-6 rounded-2xl text-center bg-bg-white border-2 border-primary-orange/20 shadow-lg hover:shadow-2xl hover:-translate-y-1 transition-all duration-300 group hover:scale-105">
+              <h3 class="text-xs font-semibold text-text-secondary tracking-widest mb-2 uppercase">Price</h3>
+              <p id="price" class="text-2xl sm:text-3xl font-bold text-text-dark group-hover:text-primary-orange transition-colors">Loading...</p>
+            </div>
+
+            <!-- Liquidity -->
+            <div class="relative p-6 rounded-2xl text-center bg-bg-white border-2 border-primary-orange/20 shadow-lg hover:shadow-2xl hover:-translate-y-1 transition-all duration-300 group hover:scale-105">
+              <h3 class="text-xs font-semibold text-text-secondary tracking-widest mb-2 uppercase">Liquidity</h3>
+              <p id="liquidity" class="text-2xl sm:text-3xl font-bold text-text-dark group-hover:text-primary-orange transition-colors">Loading...</p>
+            </div>
+
+            <!-- Market Cap -->
+            <div class="relative p-6 rounded-2xl text-center bg-bg-white border-2 border-primary-orange/20 shadow-lg hover:shadow-2xl hover:-translate-y-1 transition-all duration-300 group hover:scale-105">
+              <h3 class="text-xs font-semibold text-text-secondary tracking-widest mb-2 uppercase">Market Cap</h3>
+              <p id="mc" class="text-2xl sm:text-3xl font-bold text-text-dark group-hover:text-primary-orange transition-colors">Loading...</p>
+            </div>
+
+            <!-- 24H Volume -->
+            <div class="relative p-6 rounded-2xl text-center bg-bg-white border-2 border-primary-orange/20 shadow-lg hover:shadow-2xl hover:-translate-y-1 transition-all duration-300 group hover:scale-105">
+              <h3 class="text-xs font-semibold text-text-secondary tracking-widest mb-2 uppercase">24H Volume</h3>
+              <p id="vol" class="text-2xl sm:text-3xl font-bold text-text-dark group-hover:text-primary-orange transition-colors">Loading...</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <div id="about" class="w-full px-4 sm:px-6 lg:px-8 py-12 sm:py-16 lg:py-20 bg-bg-light">
+    <div class="max-w-7xl mx-auto">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12">
+        <!-- Right Container - About -->
+        <div class="relative p-6 sm:p-8 bg-bg-white border-2 border-primary-orange/20 rounded-2xl shadow-lg hover:shadow-2xl hover:-translate-y-1 transition-all duration-300 group hover:scale-105">
+          <h3 class="text-2xl sm:text-3xl font-bold text-text-dark mb-4 group-hover:text-primary-orange transition-colors [text-shadow:_0_1px_2px_rgba(255,153,102,0.08)] tracking-wide">About</h3>
+          <p class="text-text-secondary text-sm sm:text-base leading-relaxed font-medium">This token is just a community coin. People support it, share it, and help it grow. It uses social media and influencers to get attention. The more people talk about it, the bigger it gets.</p>
+        </div>
+
+        <!-- Left Container - Narrative -->
+        <div id="narrative" class="relative p-6 sm:p-8 bg-bg-white border-2 border-primary-orange/20 rounded-2xl shadow-lg hover:shadow-2xl hover:-translate-y-1 transition-all duration-300 group hover:scale-105">
+          <h3 class="text-2xl sm:text-3xl font-bold text-text-dark mb-4 group-hover:text-primary-orange transition-colors [text-shadow:_0_1px_2px_rgba(255,153,102,0.08)] tracking-wide">Narrative</h3>
+          <p class="text-text-secondary text-sm sm:text-base leading-relaxed font-medium">The token's name comes from a pig that has the most followers on Instagram. This was talked about in a New York Post article on March 14, 2026. The idea behind the token is that the community pushes it, and influencers (KOLs) help promote it.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Gallery Section -->
+  <section class="w-full px-4 sm:px-6 lg:px-8 py-16 sm:py-20 lg:py-24 bg-bg-light">
+    <div class="max-w-7xl mx-auto">
+      <h2 class="text-3xl sm:text-4xl font-bold text-center text-text-dark mb-16 animate-fade-in [text-shadow:_0_2px_4px_rgba(255,153,102,0.1)] tracking-wide">📸 Gallery</h2>
+
+      <!-- Top Row (3 items) -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mb-6">
+        <div class="group relative h-40 sm:h-48 overflow-hidden rounded-2xl shadow-lg hover:shadow-2xl hover:-translate-y-2 transition-all duration-300">
+          <img src="./images/merlin1.jpeg" alt="Merlin 1" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+          <div class="absolute inset-0 border-4 border-primary-orange opacity-0 group-hover:opacity-100 transition-opacity duration-300 rounded-2xl"></div>
+        </div>
+        <div class="group relative h-40 sm:h-48 overflow-hidden rounded-2xl shadow-lg hover:shadow-2xl hover:-translate-y-2 transition-all duration-300">
+          <img src="./images/merlin2.jpeg" alt="Merlin 2" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+          <div class="absolute inset-0 border-4 border-primary-orange opacity-0 group-hover:opacity-100 transition-opacity duration-300 rounded-2xl"></div>
+        </div>
+        <div class="group relative h-40 sm:h-48 overflow-hidden rounded-2xl shadow-lg hover:shadow-2xl hover:-translate-y-2 transition-all duration-300">
+          <img src="./images/merlin3.jpeg" alt="Merlin 3" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+          <div class="absolute inset-0 border-4 border-primary-orange opacity-0 group-hover:opacity-100 transition-opacity duration-300 rounded-2xl"></div>
+        </div>
+      </div>
+
+      <!-- Bottom Row (2 items) -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-6">
+        <div class="group relative h-40 sm:h-48 overflow-hidden rounded-2xl shadow-lg hover:shadow-2xl hover:-translate-y-2 transition-all duration-300">
+          <img src="./images/merlin4.jpeg" alt="Merlin 4" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+          <div class="absolute inset-0 border-4 border-primary-orange opacity-0 group-hover:opacity-100 transition-opacity duration-300 rounded-2xl"></div>
+        </div>
+        <div class="group relative h-40 sm:h-48 overflow-hidden rounded-2xl shadow-lg hover:shadow-2xl hover:-translate-y-2 transition-all duration-300">
+          <img src="./images/merlin5.jpeg" alt="Merlin 5" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+          <div class="absolute inset-0 border-4 border-primary-orange opacity-0 group-hover:opacity-100 transition-opacity duration-300 rounded-2xl"></div>
+        </div>
+      </div>
+
+      <!-- Extra Row (hidden initially) -->
+      <div class="hidden grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mb-6" id="extraRow">
+        <div class="group relative h-40 sm:h-48 overflow-hidden rounded-2xl shadow-lg hover:shadow-2xl hover:-translate-y-2 transition-all duration-300">
+          <img src="./images/merlin6.jpeg" alt="Merlin 6" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+          <div class="absolute inset-0 border-4 border-primary-orange opacity-0 group-hover:opacity-100 transition-opacity duration-300 rounded-2xl"></div>
+        </div>
+        <div class="group relative h-40 sm:h-48 overflow-hidden rounded-2xl shadow-lg hover:shadow-2xl hover:-translate-y-2 transition-all duration-300">
+          <img src="./images/merlin7.jpeg" alt="Merlin 7" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+          <div class="absolute inset-0 border-4 border-primary-orange opacity-0 group-hover:opacity-100 transition-opacity duration-300 rounded-2xl"></div>
+        </div>
+        <div class="group relative h-40 sm:h-48 overflow-hidden rounded-2xl shadow-lg hover:shadow-2xl hover:-translate-y-2 transition-all duration-300">
+          <img src="./images/merlin8.jpeg" alt="Merlin 8" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+          <div class="absolute inset-0 border-4 border-primary-orange opacity-0 group-hover:opacity-100 transition-opacity duration-300 rounded-2xl"></div>
+        </div>
+        <div class="group relative h-40 sm:h-48 overflow-hidden rounded-2xl shadow-lg hover:shadow-2xl hover:-translate-y-2 transition-all duration-300">
+          <img src="./images/merlin9.jpeg" alt="Merlin 9" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+          <div class="absolute inset-0 border-4 border-primary-orange opacity-0 group-hover:opacity-100 transition-opacity duration-300 rounded-2xl"></div>
+        </div>
+        <div class="group relative h-40 sm:h-48 overflow-hidden rounded-2xl shadow-lg hover:shadow-2xl hover:-translate-y-2 transition-all duration-300">
+          <img src="./images/merlin10.jpeg" alt="Merlin 10" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+          <div class="absolute inset-0 border-4 border-primary-orange opacity-0 group-hover:opacity-100 transition-opacity duration-300 rounded-2xl"></div>
+        </div>
+      </div>
+
+      <!-- See More Button -->
+      <div class="text-center">
+        <button id="seeMoreBtn" class="px-10 py-4 bg-gradient-to-r from-primary-orange to-primary-coral text-white font-bold rounded-full shadow-lg hover:shadow-2xl hover:scale-110 transition-all duration-300 text-sm sm:text-base transform hover:-translate-y-1">🔍 See More</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- How to Buy Section -->
+  <section class="w-full bg-bg-light px-4 sm:px-6 lg:px-8 py-24 sm:py-28 lg:py-32">
+    <div class="max-w-7xl mx-auto">
+      <h2 class="text-4xl sm:text-5xl font-black text-center text-text-dark mb-16 animate-fade-in [text-shadow:_0_4px_8px_rgba(255,153,102,0.12)] tracking-wider">💳 How To Buy Merlin</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- Step 1 -->
+        <div class="opacity-0 animate-fade-in bg-bg-white border-2 border-primary-orange/20 rounded-2xl p-8 text-center shadow-lg hover:shadow-2xl hover:scale-110 transition-all transform hover:-translate-y-2" style="animation-delay: 0.1s;">
+          <div class="w-16 h-16 rounded-full bg-primary-orange text-white flex items-center justify-center mx-auto mb-6 text-3xl font-black">1</div>
+          <h3 class="text-xl font-black text-text-dark mb-3 group-hover:text-primary-orange [text-shadow:_0_1px_2px_rgba(255,153,102,0.08)] tracking-wide">Get A Wallet</h3>
+          <p class="text-text-secondary text-sm sm:text-base leading-relaxed font-medium">Download Phantom or your favorite Solana wallet</p>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="opacity-0 animate-fade-in bg-bg-white border-2 border-primary-orange/20 rounded-2xl p-8 text-center shadow-lg hover:shadow-2xl hover:scale-110 transition-all transform hover:-translate-y-2" style="animation-delay: 0.2s;">
+          <div class="w-16 h-16 rounded-full bg-primary-orange text-white flex items-center justify-center mx-auto mb-6 text-3xl font-black">2</div>
+          <h3 class="text-xl font-black text-text-dark mb-3 group-hover:text-primary-orange [text-shadow:_0_1px_2px_rgba(255,153,102,0.08)] tracking-wide">Get SOL</h3>
+          <p class="text-text-secondary text-sm sm:text-base leading-relaxed font-medium">Buy SOL from any exchange and send to your wallet</p>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="opacity-0 animate-fade-in bg-bg-white border-2 border-primary-orange/20 rounded-2xl p-8 text-center shadow-lg hover:shadow-2xl hover:scale-110 transition-all transform hover:-translate-y-2" style="animation-delay: 0.3s;">
+          <div class="w-16 h-16 rounded-full bg-primary-orange text-white flex items-center justify-center mx-auto mb-6 text-3xl font-black">3</div>
+          <h3 class="text-xl font-black text-text-dark mb-3 group-hover:text-primary-orange [text-shadow:_0_1px_2px_rgba(255,153,102,0.08)] tracking-wide">Swap</h3>
+          <p class="text-text-secondary text-sm sm:text-base leading-relaxed font-medium">Go to Pump.fun and paste the $MERLIN address</p>
+        </div>
+
+        <!-- Step 4 -->
+        <div class="opacity-0 animate-fade-in bg-bg-white border-2 border-primary-orange/20 rounded-2xl p-8 text-center shadow-lg hover:shadow-2xl hover:scale-110 transition-all transform hover:-translate-y-2" style="animation-delay: 0.4s;">
+          <div class="w-16 h-16 rounded-full bg-primary-orange text-white flex items-center justify-center mx-auto mb-6 text-3xl font-black">🎉</div>
+          <h3 class="text-xl font-black text-text-dark mb-3 group-hover:text-primary-orange [text-shadow:_0_1px_2px_rgba(255,153,102,0.08)] tracking-wide">You Own Merlin!</h3>
+          <p class="text-text-secondary text-sm sm:text-base leading-relaxed font-medium">Welcome to the $MERLIN community!</p>
+        </div>
+      </div>
+      
+      <!-- Call to Action -->
+      <div class="mt-16 text-center">
+        <div class="inline-block">
+          <a href="https://pump.fun/coin/Fu6Vi2K8P9ih9k8dSCEp6kpMYwvbzbBHBNApN4jipump" class="inline-flex items-center gap-3 px-12 py-5 bg-gradient-to-r from-primary-orange to-primary-coral text-white font-black rounded-full shadow-xl hover:shadow-2xl hover:scale-110 transition-all duration-300 transform hover:-translate-y-1">
+            <span>Buy Now</span>
+            <span class="text-2xl animate-bounce">→</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Community Section -->
+  <section id="community" class="w-full px-4 sm:px-6 lg:px-8 py-24 sm:py-28 lg:py-32 bg-bg-light">
+    <div class="max-w-7xl mx-auto">
+      <h2 class="text-4xl sm:text-5xl font-black text-center text-text-dark mb-16 animate-fade-in [text-shadow:_0_4px_8px_rgba(255,153,102,0.12)] tracking-wider">👥 Join The Community</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12">
+        <!-- X Community -->
+        <div class="opacity-0 animate-fade-in bg-bg-white border-2 border-primary-orange/20 rounded-2xl p-8 sm:p-10 text-center shadow-lg hover:shadow-2xl hover:scale-105 transition-all transform hover:-translate-y-2" style="animation-delay: 0.1s;">
+          <div class="w-16 h-16 rounded-full bg-primary-orange text-white flex items-center justify-center mx-auto mb-6 text-2xl">𝕏</div>
+          <h3 class="text-2xl sm:text-3xl font-black text-text-dark mb-4 group-hover:text-primary-orange transition-colors [text-shadow:_0_1px_2px_rgba(255,153,102,0.08)] tracking-wide">X Community</h3>
+          <p class="text-text-secondary mb-6">Join our active X community for updates and discussions</p>
+          <a href="https://x.com/i/communities/2033619124145049854" class="inline-block px-10 py-4 bg-gradient-to-r from-primary-orange to-primary-coral text-white font-bold rounded-full hover:shadow-lg hover:scale-110 transition-all transform hover:-translate-y-1">🔗 Join Us</a>
+        </div>
+
+        <!-- Instagram -->
+        <div class="opacity-0 animate-fade-in bg-bg-white border-2 border-primary-orange/20 rounded-2xl p-8 sm:p-10 text-center shadow-lg hover:shadow-2xl hover:scale-105 transition-all transform hover:-translate-y-2" style="animation-delay: 0.2s;">
+          <div class="w-16 h-16 rounded-full bg-primary-orange text-white flex items-center justify-center mx-auto mb-6 text-2xl">📸</div>
+          <h3 class="text-2xl sm:text-3xl font-black text-text-dark mb-4 group-hover:text-primary-orange transition-colors [text-shadow:_0_1px_2px_rgba(255,153,102,0.08)] tracking-wide">Instagram</h3>
+          <p class="text-text-secondary mb-6">Follow Merlin for epic moments and fun content</p>
+          <a href="https://www.instagram.com/merlinthepig" class="inline-block px-10 py-4 bg-gradient-to-r from-primary-orange to-primary-coral text-white font-bold rounded-full hover:shadow-lg hover:scale-110 transition-all transform hover:-translate-y-1">📱 Follow Now</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contract Address Section -->
+  <section class="w-full px-4 sm:px-6 lg:px-8 py-12 sm:py-16 lg:py-20 flex justify-center bg-bg-light">
+    <div class="w-full max-w-2xl">
+      <div class="relative p-6 sm:p-8 bg-bg-white border-2 border-primary-orange/20 rounded-2xl shadow-lg hover:shadow-2xl hover:-translate-y-1 transition-all duration-300 group">
+        <!-- Header -->
+        <div class="text-center mb-6">
+          <span class="text-xs font-semibold text-text-secondary tracking-widest uppercase">🔒 Contract Address</span>
+        </div>
+
+        <!-- Content -->
+        <div class="space-y-4">
+          <!-- Address Box -->
+          <div class="p-4 border border-primary-orange/20 rounded-lg bg-bg-cream text-center">
+            <p id="contractAddress" class="text-sm sm:text-base font-mono text-text-dark break-all">
+             Fu6Vi2K8P9ih9k8dSCEp6kpMYwvbzbBHBNApN4jipump
+            </p>
+          </div>
+
+          <!-- Copy Button -->
+          <button id="copyBtn" class="w-full py-4 bg-gradient-to-r from-primary-orange to-primary-coral text-white font-bold rounded-lg hover:shadow-lg hover:scale-105 transition-all duration-300 text-sm sm:text-base transform hover:-translate-y-1">
+            📋 COPY ✓
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="w-full bg-bg-light px-4 sm:px-6 lg:px-8 py-16 sm:py-20 mt-10 border-t-2 border-primary-orange/20">
+    <div class="max-w-7xl mx-auto text-center">
+      <h3 class="text-3xl sm:text-4xl font-black mb-4 animate-fade-in text-text-dark [text-shadow:_0_2px_4px_rgba(255,153,102,0.1)] tracking-wide">🐷 Merlin The Pig</h3>
+      <p class="text-text-secondary mb-8 text-sm sm:text-base">The memecoin that broke the internet • Powered by community 💪</p>
+      <div class="flex justify-center gap-8 mb-10 flex-wrap">
+        <a href="https://x.com/i/communities/2033619124145049854" target="_blank" class="px-6 py-3 bg-gradient-to-r from-primary-orange to-primary-coral border border-primary-orange text-white font-bold rounded-full hover:shadow-lg hover:scale-110 transition-all transform hover:-translate-y-1">𝕏 X</a>
+        <a href="https://www.instagram.com/merlinthepig" target="_blank" class="px-6 py-3 bg-gradient-to-r from-primary-orange to-primary-coral border border-primary-orange text-white font-bold rounded-full hover:shadow-lg hover:scale-110 transition-all transform hover:-translate-y-1">📸 Instagram</a>
+        <a href="https://pump.fun/coin/Fu6Vi2K8P9ih9k8dSCEp6kpMYwvbzbBHBNApN4jipump" target="_blank" class="px-6 py-3 bg-gradient-to-r from-primary-orange to-primary-coral border border-primary-orange text-white font-bold rounded-full hover:shadow-lg hover:scale-110 transition-all transform hover:-translate-y-1">💰 Buy</a>
+      </div>
+      <p class="text-xs text-text-secondary/60">© 2026 $MERLIN. All rights reserved. • Community Driven • Made with 💖</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    // Menu toggle functionality
+    const menuToggle = document.getElementById('menu-toggle');
+    const menu = document.getElementById('menu');
+    
+    if (menuToggle && menu) {
+      menuToggle.addEventListener('click', (e) => {
+        e.stopPropagation();
+        menu.classList.toggle('hidden');
+      });
+      
+      // Close menu when a link is clicked
+      const menuLinks = menu.querySelectorAll('a');
+      menuLinks.forEach(link => {
+        link.addEventListener('click', () => {
+          menu.classList.add('hidden');
+        });
+      });
+      
+      // Close menu when clicking outside
+      document.addEventListener('click', (e) => {
+        if (!menuToggle.contains(e.target) && !menu.contains(e.target)) {
+          menu.classList.add('hidden');
+        }
+      });
+    }
+  </script>
+</body>
+</html>
